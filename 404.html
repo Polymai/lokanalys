@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="sv">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="referrer" content="no-referrer">
+  <title>Lokanalys</title>
+  <style>
+    *{box-sizing:border-box} body{margin:0;background:#f5f3ec;color:#172321;font:1rem/1.5 system-ui,sans-serif}
+    main{width:min(24rem,calc(100% - 3rem));margin:14vh auto} h1{font-size:2.5rem;letter-spacing:-.06em;margin:0 0 2rem}
+    h1 span{color:#508479} label{display:block;font-weight:600} input,button{font:inherit;width:100%;padding:.75rem;border-radius:.3rem}
+    input{margin:.45rem 0 1rem;background:white;border:1px solid #879792} button{border:0;background:#214b43;color:white;font-weight:650;cursor:pointer}
+    button:disabled{opacity:.65} :focus-visible{outline:3px solid #367e71;outline-offset:3px} [role=status]{min-height:1.5rem}
+    @media screen and (min-width:1025px){html{font-size:75%} h1{margin-bottom:1.5rem} input,button{padding:.6rem .75rem} input{font-size:.875rem}}
+  </style>
+</head>
+<body><main><h1>Lokanalys<span>.</span></h1>
+  <form id="pilot"><label id="pilot-label" for="password">Åtkomstkod</label>
+    <input id="password" aria-labelledby="pilot-label" type="password" autocomplete="off" required maxlength="256">
+    <button type="submit">Fortsätt till inloggning</button>
+  </form><p id="status" role="status"></p><noscript>Aktivera JavaScript för att fortsätta.</noscript>
+</main><script src="data/supabaseConfig.js"></script><script src="pilot.js" defer></script></body>
+</html>
